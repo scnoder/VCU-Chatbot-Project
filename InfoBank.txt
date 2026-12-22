@@ -1,0 +1,172 @@
+SOURCE MATERIAL STARTS HERE ____________________________--
+CMSC�101.  Introduction to Computer Science.  3 Hours.
+Semester course; 3 lecture hours. 3 credits. Prerequisite: MATH�139 or MATH�141 with a minimum grade of C. An introduction to the work of computer scientists, including an overview of current research and application areas as well as career opportunities. Topics include problem-solving, the basics of computer organization, the software engineering life cycle, research resources and social and ethical aspects of technology. Additional topics also include binary, hexadecimal, two�s complement, floating point representation, ASCII and Unicode.
+---------------------------------------------------------------
+
+CMSC�320.  Software Engineering and Web Development.  3 Hours.
+Semester course; 3 lecture hours (delivered online). 3 credits. Prerequisite: CMSC�210 or CMSC�254. Introduction to software engineering and web development. The course introduces students to the software development process, including design, development and testing principles. Students will apply these principles in the development of a web application. This course is not applicable for credit toward any College of Engineering degrees.
+---------------------------------------------------------------
+
+CMSC�355.  Fundamentals of Software Engineering.  3 Hours.
+Semester course; 3 lecture hours. 3 credits. Prerequisite: CMSC�256 or EGRE�347, either with a minimum grade of C. Provides an overview of how to engineer software systems, including all stages of the software development process based on agile principles. Familiarizes students with modern software tooling and the principles of software quality and testing. Students will work in teams to gain experience in software development methodology, write specification and design documents, and develop a prototype.
+---------------------------------------------------------------
+
+CMSC�420.  Software Project Management.  3 Hours.
+Semester course; 3 lecture hours. 3 credits. Prerequisite: CMSC�355 with a minimum grade of C. Study of the logistics of team software development. Students work in teams to gain experience in software management and develop the components of a larger software product. Topics include risk management, project planning, quality management, configuration management and software testing.
+---------------------------------------------------------------
+
+CMSC�425.  Introduction to Software Analysis and Testing.  3 Hours.
+Semester course; 3 lecture hours. 3 credits. Prerequisite: CMSC�355 with a minimum grade of C. Enrollment is restricted to majors in the computer science program. A practical introduction to testing complex software applications. An introduction to concepts and techniques used in the analysis of software, including basic and advanced control flow and data flow analyses. Using analytic results to derive test data and validate the correct implementation of programs. Advanced testing strategies including random, structural, mutation and fuzzing.
+---------------------------------------------------------------
+
+CMSC�426.  Software as a Service.  3 Hours.
+Semester course; 3 lecture hours. 3 credits. Prerequisite: CMSC�355 with a minimum grade of C. Enrollment is restricted to majors in the computer science program. Students will examine the challenges, opportunities and open problems of software-as-a-service deployed on commodity cloud computing platforms. Covers relevant software architectures and API design principles. Includes concepts of modern software frameworks for software development, cloud computing for software deployment and software operations. Students participate in projects that use modern tooling to develop, deploy and monitor a software application.
+---------------------------------------------------------------
+
+CMSC�451.  Senior Project I.  1 Hour.
+Semester course; 1 lecture hour. 1 credit. Prerequisites: CMSC�355 with a minimum grade of C; and UNIV�200 or HONR�200 or equivalent. Corequisite: CMSC�441. Enrollment is restricted to Bachelor of Science in Computer Science majors with senior standing who have 24 credits in computer science courses. This weekly seminar presents and discusses topics relevant to senior-level computer science students in support of the capstone project and upcoming graduation. A single course coordinator manages and administers the course and schedules the various faculty lectures and guest speakers. Topics include, but are not limited to, the following: proposal writing; project planning and management; scheduling resources and budgeting for software development projects; patents and intellectual property; entrepreneurship; ethical, legal and social issues in computing; and professional responsibilities of computer scientists. Each student will write and revise a research paper on a technical topic associated with his or her project or experience. A final project report and presentation, which will include a discussion of associated legal, social and/or ethical issues, are due at the conclusion of the two-semester project or experience. The courses in this sequence cannot be counted as upper-level CMSC electives for students graduating under bulletins prior to 2008-09.
+---------------------------------------------------------------
+
+CMSC�452.  Senior Project II.  1 Hour.
+Semester course; 1 lecture hour. 1 credit. Prerequisites: CMSC�408, CMSC�441 and CMSC�451, each with a minimum grade of C. Corequisite: CMSC�442. Enrollment is restricted to students with senior standing in the computer science department. This weekly seminar presents and discusses topics relevant to senior-level computer science students in support of the capstone project and upcoming graduation. A single course coordinator manages and administers the course and schedules the various faculty lectures and guest speakers. Topics include, but are not limited to, the following: proposal writing; project planning and management; scheduling resources and budgeting for software development projects; patents and intellectual property; entrepreneurship; ethical, legal and social issues in computing; and professional responsibilities of computer scientists. Each student will write and revise a research paper on a technical topic associated with his or her project or experience. Students must continue on the same project that was started in CMSC�451. A final project report and presentation, which will include a discussion of associated legal, social and/or ethical issues, are due at the conclusion of the two-semester project or experience. The courses in this sequence cannot be counted as upper-level CMSC electives for students graduating under bulletins prior to 2008-09.
+---------------------------------------------------------------
+
+CMSC�502.  Parallel Algorithms.  3 Hours.
+Semester course; 3 lecture hours (delivered online, face-to-face or hybrid). 3 credits. Prerequisites: CMSC�312 and CMSC�401. Enrollment is restricted to students with graduate standing or those accepted into the accelerated B.S. to M.S. program in computer science. Software and hardware mechanisms for providing mutual exclusion in uniprocessor and multiprocessor environments. Architectural issues including pipeline design, superscalar computers, multiprocessors, memory systems, peripherals, interfacing techniques, networks, performance and software issues. Design and uses of parallel algorithms to solve concurrency problems in a distributed environment including message passing and remote procedure calls. Students will work in teams (as well as on individual projects) to design and implement parallel algorithms.
+---------------------------------------------------------------
+
+CMSC�525.  Introduction to Software Analysis, Testing and Verification.  3 Hours.
+Semester course; 3 lecture hours (delivered online, face-to-face or hybrid). 3 credits. Prerequisites: CMSC�304 and CMSC�401. Enrollment is restricted to students with graduate standing or those accepted into the accelerated B.S. to M.S. program in computer science. An introduction to concepts and techniques used in the analysis of software for certain properties. Using analytic results to derive test data and verify the correct implementation of programs. Flow graphs, fault/failure model, theoretical and practical limitations. Control flow, data flow and error flow analyses. Testing strategies including random, structural, mutation and error flow. Software metrics.
+---------------------------------------------------------------
+
+CMSC�605.  Advanced Computer Architecture.  3 Hours.
+Semester course; 3 lecture hours. 3 credits. Prerequisite: EGRE�426 or with permission of instructor. This course will focus on the design and analysis of high performance computer architectures. Topics investigated include pipeline design, superscalar computers, multiprocessors, memory systems, peripherals, interfacing techniques, networks, performance and software issues. Crosslisted as: EGRE�635.
+---------------------------------------------------------------
+
+CMSC�618.  Database and Application Security.  3 Hours.
+Semester course; 3 lecture hours. 3 credits. Theory and practice of database and software security focusing in particular on some common database software security risks and on the identification of potential threats and vulnerabilities. Crosslisted as: CISS�618.
+---------------------------------------------------------------
+
+CMSC�624.  Software Quality Assurance.  3 Hours.
+Semester course; 3 lecture hours. 3 credits. Prerequisites: a course in software engineering and graduate standing in computer science, or permission of instructor. A study of issues that affect the quality of software and of methodology to assure that software products are of the desired quality. This also includes issues in assessing product quality as well as the process by which the software is produced. Topics include various methodologies, standards, metrics and tools.
+---------------------------------------------------------------
+
+CMSC�625.  Advanced Software Analysis, Testing and Verification.  3 Hours.
+Semester course; 3 lecture hours. 3 credits. Prerequisite: CMSC�525. Studies the concepts and techniques used in the analysis of software and the derivation of test data. Focuses on software metrics and reliability; construction of tools to aid software analysis and testing. Requires students to review seminal and current papers from the literature, and lead their discussion in class.
+---------------------------------------------------------------
+CMSC�101.  Introduction to Computer Science.  3 Hours.
+Semester course; 3 lecture hours. 3 credits. Prerequisite: MATH�139 or MATH�141 with a minimum grade of C. An introduction to the work of computer scientists, including an overview of current research and application areas as well as career opportunities. Topics include problem-solving, the basics of computer organization, the software engineering life cycle, research resources and social and ethical aspects of technology. Additional topics also include binary, hexadecimal, two�s complement, floating point representation, ASCII and Unicode.
+---------------------------------------------------------------
+
+CMSC�320.  Software Engineering and Web Development.  3 Hours.
+Semester course; 3 lecture hours (delivered online). 3 credits. Prerequisite: CMSC�210 or CMSC�254. Introduction to software engineering and web development. The course introduces students to the software development process, including design, development and testing principles. Students will apply these principles in the development of a web application. This course is not applicable for credit toward any College of Engineering degrees.
+---------------------------------------------------------------
+
+CMSC�355.  Fundamentals of Software Engineering.  3 Hours.
+Semester course; 3 lecture hours. 3 credits. Prerequisite: CMSC�256 or EGRE�347, either with a minimum grade of C. Provides an overview of how to engineer software systems, including all stages of the software development process based on agile principles. Familiarizes students with modern software tooling and the principles of software quality and testing. Students will work in teams to gain experience in software development methodology, write specification and design documents, and develop a prototype.
+---------------------------------------------------------------
+
+CMSC�420.  Software Project Management.  3 Hours.
+Semester course; 3 lecture hours. 3 credits. Prerequisite: CMSC�355 with a minimum grade of C. Study of the logistics of team software development. Students work in teams to gain experience in software management and develop the components of a larger software product. Topics include risk management, project planning, quality management, configuration management and software testing.
+---------------------------------------------------------------
+
+CMSC�425.  Introduction to Software Analysis and Testing.  3 Hours.
+Semester course; 3 lecture hours. 3 credits. Prerequisite: CMSC�355 with a minimum grade of C. Enrollment is restricted to majors in the computer science program. A practical introduction to testing complex software applications. An introduction to concepts and techniques used in the analysis of software, including basic and advanced control flow and data flow analyses. Using analytic results to derive test data and validate the correct implementation of programs. Advanced testing strategies including random, structural, mutation and fuzzing.
+---------------------------------------------------------------
+
+CMSC�426.  Software as a Service.  3 Hours.
+Semester course; 3 lecture hours. 3 credits. Prerequisite: CMSC�355 with a minimum grade of C. Enrollment is restricted to majors in the computer science program. Students will examine the challenges, opportunities and open problems of software-as-a-service deployed on commodity cloud computing platforms. Covers relevant software architectures and API design principles. Includes concepts of modern software frameworks for software development, cloud computing for software deployment and software operations. Students participate in projects that use modern tooling to develop, deploy and monitor a software application.
+---------------------------------------------------------------
+
+CMSC�451.  Senior Project I.  1 Hour.
+Semester course; 1 lecture hour. 1 credit. Prerequisites: CMSC�355 with a minimum grade of C; and UNIV�200 or HONR�200 or equivalent. Corequisite: CMSC�441. Enrollment is restricted to Bachelor of Science in Computer Science majors with senior standing who have 24 credits in computer science courses. This weekly seminar presents and discusses topics relevant to senior-level computer science students in support of the capstone project and upcoming graduation. A single course coordinator manages and administers the course and schedules the various faculty lectures and guest speakers. Topics include, but are not limited to, the following: proposal writing; project planning and management; scheduling resources and budgeting for software development projects; patents and intellectual property; entrepreneurship; ethical, legal and social issues in computing; and professional responsibilities of computer scientists. Each student will write and revise a research paper on a technical topic associated with his or her project or experience. A final project report and presentation, which will include a discussion of associated legal, social and/or ethical issues, are due at the conclusion of the two-semester project or experience. The courses in this sequence cannot be counted as upper-level CMSC electives for students graduating under bulletins prior to 2008-09.
+---------------------------------------------------------------
+
+CMSC�452.  Senior Project II.  1 Hour.
+Semester course; 1 lecture hour. 1 credit. Prerequisites: CMSC�408, CMSC�441 and CMSC�451, each with a minimum grade of C. Corequisite: CMSC�442. Enrollment is restricted to students with senior standing in the computer science department. This weekly seminar presents and discusses topics relevant to senior-level computer science students in support of the capstone project and upcoming graduation. A single course coordinator manages and administers the course and schedules the various faculty lectures and guest speakers. Topics include, but are not limited to, the following: proposal writing; project planning and management; scheduling resources and budgeting for software development projects; patents and intellectual property; entrepreneurship; ethical, legal and social issues in computing; and professional responsibilities of computer scientists. Each student will write and revise a research paper on a technical topic associated with his or her project or experience. Students must continue on the same project that was started in CMSC�451. A final project report and presentation, which will include a discussion of associated legal, social and/or ethical issues, are due at the conclusion of the two-semester project or experience. The courses in this sequence cannot be counted as upper-level CMSC electives for students graduating under bulletins prior to 2008-09.
+---------------------------------------------------------------
+
+CMSC�502.  Parallel Algorithms.  3 Hours.
+Semester course; 3 lecture hours (delivered online, face-to-face or hybrid). 3 credits. Prerequisites: CMSC�312 and CMSC�401. Enrollment is restricted to students with graduate standing or those accepted into the accelerated B.S. to M.S. program in computer science. Software and hardware mechanisms for providing mutual exclusion in uniprocessor and multiprocessor environments. Architectural issues including pipeline design, superscalar computers, multiprocessors, memory systems, peripherals, interfacing techniques, networks, performance and software issues. Design and uses of parallel algorithms to solve concurrency problems in a distributed environment including message passing and remote procedure calls. Students will work in teams (as well as on individual projects) to design and implement parallel algorithms.
+---------------------------------------------------------------
+
+CMSC�525.  Introduction to Software Analysis, Testing and Verification.  3 Hours.
+Semester course; 3 lecture hours (delivered online, face-to-face or hybrid). 3 credits. Prerequisites: CMSC�304 and CMSC�401. Enrollment is restricted to students with graduate standing or those accepted into the accelerated B.S. to M.S. program in computer science. An introduction to concepts and techniques used in the analysis of software for certain properties. Using analytic results to derive test data and verify the correct implementation of programs. Flow graphs, fault/failure model, theoretical and practical limitations. Control flow, data flow and error flow analyses. Testing strategies including random, structural, mutation and error flow. Software metrics.
+---------------------------------------------------------------
+
+CMSC�605.  Advanced Computer Architecture.  3 Hours.
+Semester course; 3 lecture hours. 3 credits. Prerequisite: EGRE�426 or with permission of instructor. This course will focus on the design and analysis of high performance computer architectures. Topics investigated include pipeline design, superscalar computers, multiprocessors, memory systems, peripherals, interfacing techniques, networks, performance and software issues. Crosslisted as: EGRE�635.
+---------------------------------------------------------------
+
+CMSC�618.  Database and Application Security.  3 Hours.
+Semester course; 3 lecture hours. 3 credits. Theory and practice of database and software security focusing in particular on some common database software security risks and on the identification of potential threats and vulnerabilities. Crosslisted as: CISS�618.
+---------------------------------------------------------------
+
+CMSC�624.  Software Quality Assurance.  3 Hours.
+Semester course; 3 lecture hours. 3 credits. Prerequisites: a course in software engineering and graduate standing in computer science, or permission of instructor. A study of issues that affect the quality of software and of methodology to assure that software products are of the desired quality. This also includes issues in assessing product quality as well as the process by which the software is produced. Topics include various methodologies, standards, metrics and tools.
+---------------------------------------------------------------
+
+CMSC�625.  Advanced Software Analysis, Testing and Verification.  3 Hours.
+Semester course; 3 lecture hours. 3 credits. Prerequisite: CMSC�525. Studies the concepts and techniques used in the analysis of software and the derivation of test data. Focuses on software metrics and reliability; construction of tools to aid software analysis and testing. Requires students to review seminal and current papers from the literature, and lead their discussion in class.
+---------------------------------------------------------------
+
+CMSC�340.  Cybersecurity Skills.  3 Hours.
+Semester course; 3 lecture hours (delivered online). 3 credits. Introduction to cybersecurity skills. The course introduces students to cybersecurity terminology, standards and best practices. Students will apply these practices as part of a cybersecurity-focused project. This course is not applicable for credit toward any College of Engineering degrees.
+---------------------------------------------------------------
+
+CMSC�408.  Databases.  3 Hours.
+Semester course; 3 lecture hours (delivered online, face-to-face or hybrid). 3 credits. Prerequisite: CMSC�355 with a minimum grade of C. Introduction to databases. Database design and the entity-relationship model. Relational database design, normalization and decomposition. Relational algebra. SQL. Data definition language. Data manipulation language. Data query language. Queries, subqueries, functions, procedures, cursors, views, triggers, indexes and transactions. Security, performance, and scalability of databases. Database installation, configuration and administration. MySQL and the web.
+---------------------------------------------------------------
+
+CMSC�412.  Social Network Analysis and Cybersecurity Risks.  3 Hours.
+Semester course; 3 lecture hours. 3 credits. Prerequisites: CMSC�401 with a minimum grade of C. Covers network models, link prediction and analysis, centrality measures, random networks, power-laws and preferential attachment, small world phenomenon and decentralized search, community structure, information propagation in networks, and security and privacy issues in OSNs.
+---------------------------------------------------------------
+
+CMSC�413.  Introduction to Cybersecurity.  3 Hours.
+Semester course; 3 lecture hours. 3 credits. Prerequisite: CMSC�357 with a minimum grade of C. This course provides introduction and basic concepts of computer security, cyber attacks, cyber defense, cyber forensics and cyber ethics.
+---------------------------------------------------------------
+
+CMSC�414.  Computer and Network Security.  3 Hours.
+Semester course; 3 lecture hours. 3 credits. Prerequisite: CMSC�357 with a minimum grade of C. This course covers the best practices of computer systems and network security. Key topics include security architecture, cryptographic systems and security management tools.
+---------------------------------------------------------------
+
+CMSC�440.  Data Communication and Networking.  3 Hours.
+Semester course; 3 lecture hours (delivered online, face-to-face or hybrid). 3 credits. Prerequisite: CMSC�357 with a minimum grade of C. The course explores computer networking, focusing on the applications and protocols that run on the Internet. Students will take a top-down approach to the layered network architecture, studying applications first and then proceeding down the network �stack� toward the physical link. Students will examine the operation of applications such as the web, FTP, e-mail and DNS. At the transport layer, students will study both connectionless UDP and connection-oriented TCP, with an in-depth study of TCP operation, specifically flow control and congestion control. Data communications are explored through various data routing protocols. Additional topics include network security and wireless/mobile networking.
+---------------------------------------------------------------
+
+CMSC�506.  Computer Networks and Communications.  3 Hours.
+Semester course; 3 lecture hours. 3 credits. Prerequisite: CMSC�312. Theoretical and applied analysis of basic data communication systems; design of networks in the framework of the OSI reference model; Local and Wide Area Networks; performance analysis of networks; error control and security. Students will work in teams to design and implement a small computer network. Crosslisted as: EGRE�526.
+---------------------------------------------------------------
+
+CMSC�512.  Advanced Social Network Analysis and Security.  3 Hours.
+Semester course; 3 lecture hours (delivered online, face-to-face or hybrid). 3 credits. Pre- or corequisites: CMSC�412 and CMSC�501. Enrollment is restricted to students with graduate standing in computer science or a related discipline such as bioinformatics or acceptance into the accelerated B.S. to M.S. program in computer science.  The purpose of the course is to teach algorithms for analyzing social networks and complex systems. The focus will be on understanding the inner workings of algorithms using in-network analysis and security threats in online social network sites. Topic covered will include modeling social and technological networks, methods for analyzing structure and dynamical processes on the network, and security and privacy issues in online social networks such as inference attacks, network anonymization, sybil attacks and defense, social bots.
+---------------------------------------------------------------
+
+CMSC�602.  Operating Systems.  3 Hours.
+Semester course; 3 lecture hours. 3 credits. Prerequisite: CMSC�502. A study of operating systems including those in multiprocessor and distributed environments. I/O programming, resource management (including processor and memory management), security and system performance evaluation.
+---------------------------------------------------------------
+
+CMSC�612.  Game Theory and Security.  3 Hours.
+Semester course; 3 lecture hours (delivered online, face-to-face or hybrid). 3 credits. Prerequisite: CMSC�401. Enrollment is restricted to students with graduate standing in computer science or those accepted into the accelerated B.S. to M.S. program in computer science. The course will provide an introduction to game theory and mechanism design concepts. Lectures cover topics such as introduction of games, equilibrium concepts, computation of game-theoretic solution concepts, mechanism, and issues in game theory and mechanism design.
+---------------------------------------------------------------
+
+CMSC�615.  Cryptocurrency and Blockchain Techniques.  3 Hours.
+Semester course; 3 lecture hours (delivered online, face-to-face or hybrid). 3 credits. Enrollment is restricted to students with graduate standing in computer science or a related discipline. The course will assume undergraduate-level background in algorithms, data structures and programming. Upon successful completion of this course, the student will be able to understand the major concepts about cryptocurrency and blockchain techniques; be familiar with major blockchain applications as well as real-world issues; understand the underlying consensus mechanisms in the Bitcoin system and other alternative cryptocurrency systems; analyze the security of Nakamoto consensus; understand, write and execute smart contracts using an Ethereum-like platform.
+---------------------------------------------------------------
+
+CMSC�618.  Database and Application Security.  3 Hours.
+Semester course; 3 lecture hours. 3 credits. Theory and practice of database and software security focusing in particular on some common database software security risks and on the identification of potential threats and vulnerabilities. Crosslisted as: CISS�618.
+---------------------------------------------------------------
+
+CMSC�622.  Network and System Security.  3 Hours.
+Semester course; 3 lecture hours (delivered online, face-to-face or hybrid). 3 credits. Studies the principles of network security and system security. Included are topics relating to application layer security, TCP layer security, network layer security and link layer security and the use of access control, intrusion detection, intrusion prevention and other related tools.
+---------------------------------------------------------------
+
+CMSC�623.  Cloud Computing.  3 Hours.
+Semester course; 3 lecture hours (delivered online, face-to-face or hybrid). 3 credits. Provides an introduction to cloud computing architecture and cloud computing security. The course covers the basic concepts of cloud computing, including memory virtualization, device virtualization and related security problems in cloud computing.
+---------------------------------------------------------------
+
+CMSC�635.  Knowledge Discovery and Data Mining.  3 Hours.
+Semester course; 3 lecture hours (delivered online, face-to-face or hybrid). 3 credits. Prerequisite: CMSC�401 or corequisite: CMSC�501. Enrollment is restricted to students with graduate standing in computer science or a related discipline such as bioinformatics, or those accepted into the accelerated B.S. to M.S. program in computer science. Covers knowledge discovery and data mining concepts, tools and methods; provides hands-on experience based on a project involving analysis of large real-life data. Topics include the knowledge discovery process, data storage and representation, preprocessing algorithms for missing data imputation, feature selection and discretization; unsupervised learning algorithms for clustering and association mining; supervised learning algorithms including decision trees, Bayesian models and introduction to support vector machines and neural networks; ensemble learning; protocols and measures for validation of predictive models; and data security and privacy issues.
+---------------------------------------------------------------
+SOurce material ends here _____________________________
